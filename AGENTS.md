@@ -86,3 +86,11 @@ Humans control the lifecycle with issue comments:
 After `/dev`, the watcher implements in the root `dev` checkout, runs
 `docker compose run --rm --no-deps test`, and commits successful work directly to
 `dev`. Promotion to `main` and Prod always requires a human through `promote.sh`.
+
+## Skills (my_skillz)
+
+Skills for this project live only in Justin's central skill library, `my_skillz`, not in this repository. Before doing one of these kinds of work, read the skill and follow it:
+
+- **wire-generated-game-art**: Import and integrate generated 2D Bubble Together / BallShoot art. Skynet: `/home/justin/projects/my_skillz/wire-generated-game-art/SKILL.md`; [GitHub](https://github.com/thehunterofshadows/my_skillz/blob/main/wire-generated-game-art/SKILL.md).
+
+Do not copy a skill into this repository. Fix or extend it in `my_skillz` (its own branch and PR there), and update this list in the same change when a skill for this project is added, renamed or removed.
